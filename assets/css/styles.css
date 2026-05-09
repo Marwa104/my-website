@@ -1,0 +1,135 @@
+:root {
+    --primary-color: #0F4C75;
+    --secondary-color: #3282B8;
+    --dark-color: #1B262C;
+    --light-color: #ffffff;
+    --third-color: #f1c74c;
+    --font-size-1: 1.8rem;
+    --font-size-2: 1.6rem;
+    --font-size-3: 1.4rem;
+    --font-size-normal: 16px;
+    --padding-1: 30px;
+    --padding-2: 15px;
+}
+
+body {
+    font-family: 'cairo';
+    color: var(--dark-color);
+}
+
+.font-size-normal {
+    font-size: var(--font-size-normal);
+}
+
+.font-size-1 {
+    font-size: var(--font-size-1);
+}
+
+.font-size-2 {
+    font-size: var(--font-size-2);
+}
+
+.font-size-3 {
+    font-size: var(--font-size-3);
+}
+
+.color-primary {
+    color: var(--primary-color);
+}
+
+.color-secondary {
+    color: var(--secondary-color);
+}
+
+.color-dark {
+    color: var(--dark-color);
+}
+
+.color-light {
+    color: var(--light-color);
+}
+
+.color-third {
+    color: var(--third-color);
+}
+
+.bg-color-primary {
+    background-color: var(--primary-color);
+}
+
+.bg-color-secondary {
+    background-color: var(--secondary-color);
+}
+
+.bg-color-dark {
+    background-color: var(--dark-color);
+}
+
+.bg-color-light {
+    background-color: var(--light-color);
+}
+
+.bg-color-third {
+    background-color: var(--third-color);
+}
+
+
+.padding-1 {
+    padding: var(--padding-1);
+}
+
+.padding-2 {
+    padding: var(--padding-2);
+}
+
+.no-text-decoration {
+    text-decoration: none;
+}
+
+.center-text {
+    text-align: center;
+}
+
+.svuicon {
+    max-width: 80px;
+    margin-left: 5px;
+    margin-right: 30px;
+}
+
+.my-nav {
+    background-color: var(--third-color);
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.my-nav-a {
+    color: var(--dark-color);
+    text-decoration: none;
+}
+
+.my-header {
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.my-footer {
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.border-none {
+    border: none;
+}
+
+.border-radius-none {
+    border-radius: 0%;
+}
+
+#me {
+    max-width: 150px;
+}
